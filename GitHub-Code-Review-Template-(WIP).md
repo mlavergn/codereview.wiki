@@ -36,21 +36,21 @@
 
 ## Review Template
 
-### Concern
+### Concern (critical to minor)
 
-- [ ] Fault
+- [ ] Regression
 - [ ] Security
-- [ ] Leak
+- [ ] Resource Leak
 - [ ] Performance
-- [ ] Typo (non-blocking)
 - [ ] Style (non-blocking)
+- [ ] Typo (non-blocking)
 
-### Level of concern
+### Level of concern (high to low)
 
-- [ ] Blocking
-- [ ] Expected (non-blocking)
-- [ ] Nice to have (non-blocking)
-- [ ] Suggestion (non-blocking)
+- [ ] Blocking (ie. regression or breaks specification)
+- [ ] Expected (ie. incomplete or missing code)
+- [ ] Important (ie. tangible improvement)
+- [ ] Nice to have (ie. inconsequential or nitpick)
 
 ### What should be changed?
 
