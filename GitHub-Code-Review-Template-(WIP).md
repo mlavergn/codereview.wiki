@@ -24,8 +24,7 @@
 - [ ] Spell check pass
 - [ ] Static analyzer pass
 - [ ] Code quality analysis pass (ie. SonarQube)
-- Affected platforms
-  - [ ] All
+- Tested on
   - [ ] iOS
   - [ ] macOS
   - [ ] watchOS
@@ -42,6 +41,8 @@
 - [ ] Security
 - [ ] Resource Leak
 - [ ] Performance
+- [ ] Test Coverage
+- [ ] Documentation (non-blocking)
 - [ ] Style (non-blocking)
 - [ ] Typo (non-blocking)
 
