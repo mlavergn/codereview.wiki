@@ -1,8 +1,9 @@
 # Guidelines
 
-- PRs should be reviewed and approved within 2 working days
+- Disable PR auto assignment `[Organization > Teams > Settings > Enable auto assignment > Uncheck]`
+- Goal is to have PRs reviewed and approved within 2 working days
 - Draft PRs should not be reviewed
-- Automated tools should have the sole responsibility for enforcing code style
+- Automated tools have the ultimate responsibility for enforcing code style
 
 ***
 
