@@ -18,6 +18,7 @@
 
 ## Readiness
 
+- [ ] Self reviewed
 - [ ] Unit tests pass
 - [ ] Linter pass
 - [ ] Formatter pass
